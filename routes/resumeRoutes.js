@@ -1,7 +1,13 @@
 import express from "express";
 import protect from "../middleware/auth.js";
 import upload from "../config/multer.js";
-import { createResume, deleteResume, getByIdResume, getPublicResumeById, updateResume } from "../controllers/resumecontroller.js";
+import {
+  createResume,
+  getByIdResume,
+  getPublicResumeById,
+  deleteResume,
+  updateResume
+} from "../controllers/resumesController.js";
 
 
 const resumeRouter = express.Router();
